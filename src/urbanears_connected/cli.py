@@ -26,7 +26,7 @@ def _parser() -> argparse.ArgumentParser:
 
     parser = argparse.ArgumentParser(
         prog="urbanears",
-        description="Control and diagnose Urbanears Baggen and Stammen speakers.",
+        description="Control and diagnose Urbanears Baggen, Stammen, and Lotsen speakers.",
         epilog="Environment: URBANEARS_SPEAKER (default speaker), URBANEARS_PIN (default 1234).",
     )
     commands = parser.add_subparsers(dest="command", required=True, metavar="COMMAND")

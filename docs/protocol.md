@@ -1,11 +1,11 @@
 # Protocol notes
 
-What Baggen and Stammen speakers with firmware 1.3.26 answer on the local network. They use a Frontier Silicon
+What Baggen, Stammen, and Lotsen speakers with firmware 1.3.26 answer on the local network. They use a Frontier Silicon
 FS5332 module and its HTTP interface, FSAPI. All addresses and values below are examples.
 
 ## Discovery
 
-- mDNS `_googlecast._tcp`: TXT `md` is `Baggen XL` or `Stammen L`, `fn` is the speaker's name.
+- mDNS `_googlecast._tcp`: TXT `md` is `Baggen XL`, `Stammen L`, or `Lotsen*`, `fn` is the speaker's name.
 - `http://192.0.2.10/device` returns XML with the name, the firmware version and the API address.
 - `http://192.0.2.10/dd.xml` is the UPnP description.
 

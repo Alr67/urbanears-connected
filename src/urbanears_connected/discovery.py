@@ -9,7 +9,7 @@ from zeroconf.asyncio import AsyncServiceBrowser, AsyncServiceInfo, AsyncZerocon
 from .client import DEFAULT_PIN, Speaker, SpeakerError, parse_address
 
 SERVICE = "_googlecast._tcp.local."
-MODELS = ("baggen", "stammen")
+MODELS = ("baggen", "stammen", "lotsen")
 
 
 @dataclass(frozen=True)

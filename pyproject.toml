@@ -5,13 +5,13 @@ build-backend = "hatchling.build"
 [project]
 name = "urbanears-connected"
 version = "0.1.0"
-description = "Control and diagnose Urbanears Baggen and Stammen Connected speakers from the command line and from Claude"
+description = "Control and diagnose Urbanears Baggen, Stammen, and Lotsen Connected speakers from the command line and from Claude"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "urbanears-connected contributors" }]
 requires-python = ">=3.11"
-keywords = ["urbanears", "baggen", "stammen", "frontier-silicon", "fsapi", "mcp"]
+keywords = ["urbanears", "baggen", "stammen", "lotsen", "frontier-silicon", "fsapi", "mcp"]
 dependencies = [
     "afsapi>=1.0.3,<1.1",  # the client overrides one internal method, see client.py
     "aiohttp>=3.9,<4",

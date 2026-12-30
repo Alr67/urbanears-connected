@@ -19,6 +19,7 @@ def info(name, model, address="192.0.2.10"):
 
 def test_only_supported_models_are_kept():
     assert _from_info(info("Studio", "Stammen L")) == FoundSpeaker("Studio", "Stammen L", "192.0.2.10")
+    assert _from_info(info("Kitchen", "Lotsen")) == FoundSpeaker("Kitchen", "Lotsen", "192.0.2.10")
     assert _from_info(info("TV", "Example TV")) is None
 
 

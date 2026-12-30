@@ -1,6 +1,6 @@
 # urbanears-connected
 
-Control and diagnose Urbanears **Baggen** and **Stammen** Wi-Fi speakers ("Connected" series), from a
+Control and diagnose Urbanears **Baggen**, **Stammen**, and **Lotsen** Wi-Fi speakers ("Connected" series), from a
 command line and from Claude. Everything runs on your own network. No account, cloud or official app is needed.
 
 > Unofficial community project. Not affiliated with or endorsed by Urbanears, its owners, Frontier Smart
@@ -20,7 +20,8 @@ command line and from Claude. Everything runs on your own network. No account, c
 | Equaliser, bass, treble | `eq` | `get_options`, `set_equaliser` |
 | Multiroom group (joining and leaving is experimental) | `group` | `get_group`, `set_group_mode` |
 
-Tested models: Baggen and Stammen with firmware 1.3.26. **Reading was tested on real speakers. Commands
+Tested models: Baggen and Stammen with firmware 1.3.26 (Lotsen uses the same platform and is included in
+discovery, untested). **Reading was tested on real speakers. Commands
 that change something were only tested against a simulated speaker so far**; reports are welcome.
 
 AirPlay and Google Cast cannot be selected as a source: start them from the phone or computer that plays.
