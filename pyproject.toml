@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "urbanears-connected"
+version = "0.1.0"
+description = "Control and diagnose Urbanears Baggen and Stammen Connected speakers from the command line and from Claude"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "urbanears-connected contributors" }]
+requires-python = ">=3.11"
+keywords = ["urbanears", "baggen", "stammen", "frontier-silicon", "fsapi", "mcp"]
+dependencies = [
+    "afsapi>=1.0.3,<1.1",  # the client overrides one internal method, see client.py
+    "aiohttp>=3.9,<4",
+    "defusedxml>=0.7.1",
+    "zeroconf>=0.130",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.4,<3"]
+dev = ["mcp>=2.4,<3", "pytest>=8", "pytest-asyncio>=1", "ruff"]
+
+[project.scripts]
+urbanears = "urbanears_connected.cli:main"
+urbanears-mcp = "urbanears_connected.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/urbanears_connected"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.ruff]
+line-length = 110
